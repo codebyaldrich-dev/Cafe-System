@@ -1,7 +1,5 @@
 package CafeSystem;
-
 import java.util.ArrayList;
-
 
 public class Menu {
 	private ArrayList<Item> items = new ArrayList<>();
@@ -21,6 +19,7 @@ public class Menu {
 			System.out.println((i + 1) + ". " + items.get(i).getName() + " - ₱" + items.get(i).getPrice());
 		}
 	}
+
 	
 	public ArrayList<Item> getItems() {
 		return items;
